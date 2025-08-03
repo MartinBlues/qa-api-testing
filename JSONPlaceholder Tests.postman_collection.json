@@ -1,0 +1,40 @@
+{
+	"info": {
+		"_postman_id": "fd426814-51ea-4c70-9fb0-f984270fe91e",
+		"name": "JSONPlaceholder Tests",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47292267",
+		"_collection_link": "https://martinblues-9714194.postman.co/workspace/Martin-Blues's-Workspace~992fe323-10f3-4def-84b0-cc33f66bc915/collection/47292267-fd426814-51ea-4c70-9fb0-f984270fe91e?action=share&source=collection_link&creator=47292267"
+	},
+	"item": [
+		{
+			"name": "test request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"body\": \"Це текст посту\",\r\n  \"userId\": 1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://jsonplaceholder.typicode.com/posts",
+					"protocol": "https",
+					"host": [
+						"jsonplaceholder",
+						"typicode",
+						"com"
+					],
+					"path": [
+						"posts"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
